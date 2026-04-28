@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pathyam Ranjith Kumar | Portfolio</title>
+    <meta name="description" content="Portfolio of Pathyam Ranjith Kumar — Aspiring Full Stack Developer & Data Science Student based in Hyderabad, India.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+
+<body>
+    <!-- 3D Background Canvas -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- ============ NAVIGATION ============ -->
+    <nav class="glass-nav">
+        <div class="logo">PRK<span>.</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact" class="nav-cta">Contact Me</a></li>
+        </ul>
+        <div class="hamburger"><i class="fas fa-bars"></i></div>
+    </nav>
+
+    <!-- ============ HERO ============ -->
+    <section id="home" class="hero">
+        <div class="hero-badge">
+            <span class="hero-badge-dot"></span>
+            Open to opportunities &amp; collaborations
+        </div>
+        <div class="hero-content hidden">
+            <div class="profile-container">
+                <img src="https://res.cloudinary.com/dv1gjt416/image/upload/v1777099733/WhatsApp_Image_2026-04-09_at_11.05.51_AM_s8bxqf.jpg"
+                    alt="Pathyam Ranjith Kumar" class="profile-img">
+                <div class="glow-ring"></div>
+            </div>
+            <h1>Hi, I'm <span class="highlight">Pathyam<br>Ranjith Kumar</span></h1>
+            <h2>Aspiring Full Stack Developer &amp; Data Science Student</h2>
+            <p class="tagline">Passionate about building modern, impactful web applications</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary-btn">View My Work <i class="fas fa-arrow-right"></i></a>
+                <a href="#contact" class="btn secondary-btn">Get In Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ TICKER / MARQUEE ============ -->
+    <div class="ticker-wrap">
+        <div class="ticker-track">
+            <span class="ticker-item"><i class="fab fa-html5"></i>HTML5</span>
+            <span class="ticker-item"><i class="fab fa-css3-alt"></i>CSS3</span>
+            <span class="ticker-item"><i class="fab fa-js-square"></i>JavaScript</span>
+            <span class="ticker-item"><i class="fa-solid fa-c"></i>C Language</span>
+            <span class="ticker-item"><i class="fas fa-database"></i>Data Science</span>
+            <span class="ticker-item"><i class="fas fa-server"></i>Backend Dev</span>
+            <span class="ticker-item"><i class="fas fa-microchip"></i>IoT</span>
+            <span class="ticker-item"><i class="fas fa-mobile-alt"></i>Responsive Design</span>
+            <!-- duplicate for seamless loop -->
+            <span class="ticker-item"><i class="fab fa-html5"></i>HTML5</span>
+            <span class="ticker-item"><i class="fab fa-css3-alt"></i>CSS3</span>
+            <span class="ticker-item"><i class="fab fa-js-square"></i>JavaScript</span>
+            <span class="ticker-item"><i class="fa-solid fa-c"></i>C Language</span>
+            <span class="ticker-item"><i class="fas fa-database"></i>Data Science</span>
+            <span class="ticker-item"><i class="fas fa-server"></i>Backend Dev</span>
+            <span class="ticker-item"><i class="fas fa-microchip"></i>IoT</span>
+            <span class="ticker-item"><i class="fas fa-mobile-alt"></i>Responsive Design</span>
+        </div>
+    </div>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section">
+        <div class="container hidden">
+            <div class="about-text">
+                <p class="section-label">About Me</p>
+                <h2 class="section-title">A Developer Who Loves<br>Building for the <span>Web</span></h2>
+                <p>I'm Pathyam Ranjith Kumar, currently pursuing my B.Tech in Data Science (1st Year, 2nd Semester) at Geethanjali College of Engineering and Technology, Hyderabad.</p>
+                <p>I'm highly interested in full-stack development and continuously look for opportunities to learn, build, and grow. From IoT projects to collaborative web apps, I love turning ideas into real, working products.</p>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <span class="stat-number">2+</span>
+                        <span class="stat-label">Projects Shipped</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">3+</span>
+                        <span class="stat-label">Tech Stacks</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">1st</span>
+                        <span class="stat-label">Year B.Tech</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">∞</span>
+                        <span class="stat-label">Eagerness to Learn</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-right">
+                <div class="about-card">
+                    <div class="about-card-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <div class="about-card-body">
+                        <h4>B.Tech in Data Science</h4>
+                        <p>Geethanjali College of Engineering and Technology · 1st Year, 2nd Semester</p>
+                    </div>
+                </div>
+                <div class="about-card">
+                    <div class="about-card-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <div class="about-card-body">
+                        <h4>Based in Hyderabad, India</h4>
+                        <p>Flexible with remote collaboration and open to on-site opportunities.</p>
+                    </div>
+                </div>
+                <div class="about-card">
+                    <div class="about-card-icon"><i class="fas fa-code"></i></div>
+                    <div class="about-card-body">
+                        <h4>Full Stack Learner</h4>
+                        <p>Actively building skills across the stack — frontend, backend, databases, and IoT.</p>
+                    </div>
+                </div>
+                <div class="about-card">
+                    <div class="about-card-icon"><i class="fas fa-users"></i></div>
+                    <div class="about-card-body">
+                        <h4>Team Collaborator</h4>
+                        <p>Experienced in collaborative team projects, bringing ideas to life together.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section id="skills" class="section">
+        <div class="container hidden">
+            <p class="section-label">What I Know</p>
+            <h2 class="section-title">My <span>Skills</span></h2>
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <div class="skill-card-top">
+                        <div class="skill-icon"><i class="fa-brands fa-cuttlefish"></i></div>
+                        <div>
+                            <h3>Programming</h3>
+                            <p class="skill-desc">C Language</p>
+                        </div>
+                    </div>
+                    <div class="progress-wrapper">
+                        <div class="skill-name-row"><span>C</span><span>80%</span></div>
+                        <div class="progress-bar"><div class="progress" style="width:0%" data-width="80%"></div></div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-card-top">
+                        <div class="skill-icon"><i class="fa-brands fa-html5"></i></div>
+                        <div>
+                            <h3>Frontend</h3>
+                            <p class="skill-desc">HTML, CSS, JavaScript</p>
+                        </div>
+                    </div>
+                    <div class="progress-wrapper">
+                        <div class="skill-name-row"><span>HTML/CSS</span><span>80%</span></div>
+                        <div class="progress-bar"><div class="progress" style="width:0%" data-width="80%"></div></div>
+                    </div>
+                    <div class="progress-wrapper">
+                        <div class="skill-name-row"><span>JavaScript</span><span>65%</span></div>
+                        <div class="progress-bar"><div class="progress" style="width:0%" data-width="65%"></div></div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-card-top">
+                        <div class="skill-icon"><i class="fas fa-server"></i></div>
+                        <div>
+                            <h3>Backend</h3>
+                            <p class="skill-desc">Basics of full stack</p>
+                        </div>
+                    </div>
+                    <div class="progress-wrapper">
+                        <div class="skill-name-row"><span>General Backend</span><span>50%</span></div>
+                        <div class="progress-bar"><div class="progress" style="width:0%" data-width="50%"></div></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section id="services" class="section">
+        <div class="container hidden">
+            <div class="services-header">
+                <div>
+                    <p class="section-label">What I Offer</p>
+                    <h2 class="section-title">What I <span>Do</span></h2>
+                </div>
+                <p class="section-desc">I focus on crafting clean, functional experiences that blend design with code.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3>Web Development</h3>
+                    <p>Building responsive and modern websites from scratch using standard web technologies — structured, accessible, and fast.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-globe"></i></div>
+                    <h3>Interactive UIs</h3>
+                    <p>Creating dynamic user interfaces with smooth animations, clean layouts, and intuitive interactions that engage users.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-microchip"></i></div>
+                    <h3>IoT Projects</h3>
+                    <p>Designing and coding IoT solutions that integrate hardware with software for real-world applications like smart automation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects" class="section">
+        <div class="container hidden">
+            <p class="section-label">My Work</p>
+            <h2 class="section-title">Featured <span>Projects</span></h2>
+            <div class="projects-grid">
+
+                <!-- Project 1 -->
+                <a href="https://res.cloudinary.com/dv1gjt416/video/upload/v1777102285/project1video_kan851.mp4"
+                    target="_blank" class="project-card">
+                    <div class="project-img-placeholder">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>Smart Irrigation Model</h3>
+                        <p>An IoT-powered system that automates irrigation based on real-time soil moisture data. Integrated sensor feedback with microcontroller logic.</p>
+                        <div class="project-tags">
+                            <span>IoT</span>
+                            <span>C/C++</span>
+                            <span>Hardware</span>
+                        </div>
+                        <div class="project-link-row">
+                            <span>View Demo</span><i class="fas fa-arrow-right"></i>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Project 2 -->
+                <a href="https://keep-safe-vibe.lovable.app/" target="_blank" class="project-card">
+                    <div class="project-img-placeholder">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>Parent-Child Connection Site</h3>
+                        <p>A collaborative team project — a platform built to bridge the emotional and communication gap between elderly parents and their children.</p>
+                        <div class="project-tags">
+                            <span>HTML/CSS</span>
+                            <span>JavaScript</span>
+                            <span>Team Project</span>
+                        </div>
+                        <div class="project-link-row">
+                            <span>Visit Site</span><i class="fas fa-arrow-right"></i>
+                        </div>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section">
+        <div class="container hidden">
+            <p class="section-label">Get In Touch</p>
+            <h2 class="section-title" style="margin-bottom:3rem">Let's <span>Connect</span></h2>
+            <div class="contact-grid">
+                <div class="contact-left">
+                    <h3>I'd love to hear from you</h3>
+                    <p>Whether you want to collaborate on a project, discuss ideas, or just say hello — my inbox is always open.</p>
+                    <ul class="info-list">
+                        <li><i class="fas fa-envelope"></i> 25r11a67h3@gcet.edu.in</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Hyderabad, India</li>
+                        <li><i class="fas fa-clock"></i> Available for freelance &amp; full-time</li>
+                    </ul>
+                    <div class="social-links">
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form" onsubmit="event.preventDefault(); handleFormSubmit(this);">
+                    <div class="input-group">
+                        <input type="text" id="name" required placeholder="Your Name">
+                    </div>
+                    <div class="input-group">
+                        <input type="email" id="email" required placeholder="Your Email">
+                    </div>
+                    <div class="input-group">
+                        <textarea id="message" rows="5" required placeholder="Your Message"></textarea>
+                    </div>
+                    <button type="submit" class="btn primary-btn submit-btn">
+                        Send Message <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer>
+        <p class="footer-copy">© 2026 Pathyam Ranjith Kumar. All rights reserved.</p>
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="three-bg.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>

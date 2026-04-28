@@ -1,0 +1,86 @@
+🌐 Portfolio Website Outline
+🏠 Home Section
+Name: Pathyam Ranjith Kumar
+
+Subtitle: Aspiring Full Stack Developer | Data Science Student
+
+Tagline: Passionate about coding and building modern web applications
+
+Profile Image: Professional photo at the top center
+
+Buttons:
+
+“View Portfolio” → scrolls to Projects section
+
+“Contact Me” → scrolls to Contact section
+
+👤 About Section
+Bio:
+
+Interested in coding and full stack development
+
+Currently pursuing B.Tech in Data Science
+
+Eager to learn and grow in software development
+
+Education:
+
+Geethanjali College of Engineering and Technology
+
+B.Tech in Data Science (1st Year, 2nd Semester)
+
+💻 Skills Section
+Use progress bars or skill cards for a modern look.
+
+Programming Language: C
+
+Full Stack Development (Learning)
+
+Frontend: HTML, CSS, JavaScript
+
+Backend: Basic full stack understanding
+
+⚙️ Services Section
+Title: What I Do
+
+Web Development: Building basic to intermediate websites
+
+Add icons (💻, 🌐) with short descriptions
+
+📂 Projects Section
+Now featuring your real projects:
+
+Smart Irrigation Model
+
+Automates irrigation when soil is dry
+
+Focused on IoT + coding integration
+
+Parent-Child Connection Site
+
+Built with your team
+
+A platform to connect old parents with children
+
+Placeholder Cards:
+
+“Coming Soon Project 1”
+
+“Coming Soon Project 2”
+(Keep these for future additions)
+
+📬 Contact Section
+Email: 25r11a67h3
+
+Add a simple contact form (Name, Email, Message)
+
+Include social links (LinkedIn, GitHub) when ready
+
+🎨 Design Tips
+Use a clean, modern theme (white background, accent colors like blue/teal).
+
+Add smooth scroll animations between sections.
+
+Use cards and icons for skills/services.
+
+Keep it mobile responsive with flexbox or CSS grid.
